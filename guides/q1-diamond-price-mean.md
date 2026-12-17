@@ -2,31 +2,34 @@
 
 ## What it asks
 
-One number box. "What is the mean price of diamonds with cut = `<cut>` and color = `<color>`? Round down to a whole number." The cut and the colour are printed in your own question, so substitute your own pair for those two placeholders.
+One number box: the mean price of diamonds with a given cut and colour, rounded down to a whole number. The two values are printed in your own question. The data is the `diamonds.csv` linked on the question (the seaborn dataset, about 54,000 rows).
 
-The data is the `diamonds.csv` linked on the question (the seaborn dataset, about 54,000 rows). The note under the box says: "Checking is locked each time the page loads. Unlock it with the browser's debugger, then Check. Stuck? Explore the validation with CDP."
+## Your answer, in three steps
 
-## Read your own filter first
+1. Read your two values off your own question. It prints this sentence, with the two values in bold:
 
-The cut and the colour are not the same for every student. The page draws them from a seed built from your account, so your question might say Ideal and I, Premium and D, or any other pair. Compute against the pair printed in your question, not against someone else's.
+   "What is the mean price of diamonds with cut = **Ideal** and color = **I**? Round down to a whole number."
 
-One common draw is cut = Ideal and color = I, which gives:
+   In your copy, the bold words where mine say Ideal and I are your cut and your colour. Copy them exactly as printed, capitals included.
 
-- 2,093 matching rows out of 53,940
-- mean price 4451.970377448638
-- rounded down: **4451**
-
-For any other pair, compute it yourself:
+2. Save the `diamonds.csv` linked on the question in the same folder as this script, then run it. The only two lines you change are `CUT` and `COLOR`. It needs pandas, so `pip install pandas` first if you do not have it.
 
 ```python
-import csv
-rows = list(csv.DictReader(open("diamonds.csv")))
-sel = [float(r["price"]) for r in rows if r["cut"] == "Ideal" and r["color"] == "I"]
-print(len(sel), sum(sel) / len(sel), int(sum(sel) // len(sel)))
-# 2093 4451.970377448638 4451
+import pandas as pd
+
+CUT = "Ideal"     # change to the cut in your question
+COLOR = "I"       # change to the colour in your question
+
+diamonds = pd.read_csv("diamonds.csv")
+rows = diamonds[(diamonds["cut"] == CUT) & (diamonds["color"] == COLOR)]
+print(len(rows), rows["price"].mean(), int(rows["price"].mean()))
 ```
 
-Change `"Ideal"` and `"I"` to the pair your page shows. The check does the same sum and floor on the browser side, so any correct value for your pair passes.
+3. It prints three numbers: how many rows matched, the exact mean, and the mean rounded down. For the pair Ideal and I it prints `2093 4451.970377448638 4451`. The last number is the whole number that goes in the field. **4451 is only what Ideal plus I gives. Unless your question says Ideal and I, your answer is a different number, and that is correct.**
+
+## Why the number differs
+
+The page draws the cut and the colour from a seed built from your account, so each student gets one pair out of five cuts and seven colours, and the matching rows and mean change with it. Compute from the pair your own question shows, never from someone else's.
 
 ## Why the Check button refuses
 
@@ -92,7 +95,7 @@ The answer is graded in the browser, and Save sends the browser's score for this
 
 ## Verify before you press Check
 
-- The cut and colour in the box's question match the ones you filtered on.
+- The cut and colour you filtered on match the two bold words in your question.
 - The box contains a whole number.
 - The breakpoint is on the `if (c)` line, and the pause actually happened.
 - After resuming, the page shows Q1 as correct.
