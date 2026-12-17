@@ -19,7 +19,7 @@ Notes on how to attempt the eleven questions in TDS GA7 (Tools in Data Science, 
 
 | # | Question | What it needs | Guide |
 |---|----------|---------------|-------|
-| 1 | Average diamond price | A browser with DevTools. No account. | [q1](guides/q1-diamond-price-mean.md) |
+| 1 | Average diamond price | A browser with DevTools. No account. Your own cut and colour pair. | [q1](guides/q1-diamond-price-mean.md) |
 | 2 | Deploy an API on Cloudflare Workers | Free Cloudflare account | [q2](guides/q2-cloudflare-worker-api.md) |
 | 3 | Publish a page on Cloudflare Pages | Free Cloudflare account | [q3](guides/q3-cloudflare-pages-site.md) |
 | 4 | Two Spaces on Hugging Face | Hugging Face account | [q4](guides/q4-hugging-face-spaces.md) |
@@ -45,7 +45,7 @@ Notes on how to attempt the eleven questions in TDS GA7 (Tools in Data Science, 
 - Every submitted URL loads for someone who is not signed in to your account.
 - The Worker answers with HTTP 200 and a CORS header, and does not redirect.
 - The Pages site has exactly one `tds-code` meta tag and no stray code elsewhere in the HTML.
-- Both Spaces are awake and Running, and the Gradio endpoint is named as the question asks.
+- The Gradio Space is awake and Running, and its endpoint is named `calc`.
 - The bot's t.me page still shows a Start button.
 - Q1 was unlocked and checked in the same session you are about to Save in.
 - You have not reloaded the GA7 page since unlocking Q1.
