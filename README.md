@@ -2,6 +2,8 @@
 
 Notes on how to attempt the eleven questions in TDS GA7 (Tools in Data Science, Sep 2026 term). Every student gets their own name fragments, codes, tokens and keys, so this repo teaches the method and leaves your values to you. Nothing here is copied from anyone's submission.
 
+If you would rather have the answer than read the method, there is a solver that runs entirely in your browser: https://ga7-solver.onrender.com. You paste your own values and it returns the answer for Q1, Q6 and Q8 to Q11, and writes the finished files for Q2, Q3, Q4 and Q7. Nothing you paste leaves the page, and it needs no account.
+
 ## The assignment
 
 - 11 questions, 1 mark each, 11 marks total.
