@@ -32,6 +32,10 @@ Notes on how to attempt the eleven questions in TDS GA7 (Tools in Data Science, 
 | 10 | Triage a credential in Git history | Nothing but the page | [q10](guides/q10-git-secret.md) |
 | 11 | Audit an MCP tool fingerprint | Nothing but a script | [q11](guides/q11-mcp-fingerprint.md) |
 
+## Solver
+
+There is a companion page at https://ga7-solver.onrender.com that works out the answer to each question from your own values, and for the deploy questions it writes the files with your word and code already in them. It runs entirely in your browser and sends nothing anywhere: no account, no tracking, nothing stored. It is a helper, not a submission. The marks are yours, so you still press Check and Save yourself, and make sure anything you deployed is still live when you do.
+
 ## Order to attempt them in
 
 1. Q1, Q8, Q9, Q10 and Q11 first. They need no accounts and no deployments, and together they are five marks in about an hour.
