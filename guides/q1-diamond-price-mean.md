@@ -2,7 +2,7 @@
 
 ## What it asks
 
-One number box. "What is the mean price of diamonds with cut = <cut> and color = <color>? Round down to a whole number." The cut and the colour are printed in your own question.
+One number box. "What is the mean price of diamonds with cut = `<cut>` and color = `<color>`? Round down to a whole number." The cut and the colour are printed in your own question, so substitute your own pair for those two placeholders.
 
 The data is the `diamonds.csv` linked on the question (the seaborn dataset, about 54,000 rows). The note under the box says: "Checking is locked each time the page loads. Unlock it with the browser's debugger, then Check. Stuck? Explore the validation with CDP."
 
