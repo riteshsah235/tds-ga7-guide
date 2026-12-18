@@ -28,7 +28,7 @@ If your page says `mean`, `4,9,15,2` returns `{"code":"<YOUR-TDSH-CODE>","mean":
 
 ## What you need
 
-A Hugging Face account. On the pricing side, the Spaces docs say Static Spaces are free for everyone, while Gradio and Docker Spaces run on compute and need a paid plan to create (PRO for personal accounts), with free personal accounts in good standing still able to host up to 2 Gradio Spaces on ZeroGPU. If your brand new account is refused a Gradio Space, that is the gate you are hitting, so read the current docs and the error HF shows you before you pay for anything.
+A Hugging Face account. Static Spaces are free for everyone. The Gradio Space runs on ZeroGPU, and HF's ZeroGPU docs set two conditions on free hosting: a verified email, and an account older than 30 days. An account that meets both can host up to 2 ZeroGPU Spaces. An account that misses either one is refused when it creates the Space, so a new account cannot host this Space until it is 30 days old. PRO raises the limit to 10 ZeroGPU Spaces. ZeroGPU is Gradio-only, so the static Space is not affected by any of this. The conditions are in the [ZeroGPU docs](https://huggingface.co/docs/hub/spaces-zerogpu).
 
 ## Method
 
@@ -86,3 +86,4 @@ Use `--sdk static` and upload `index.html` for the static Space.
 - On the Gradio Space, open "Use via API" and call `calc` with `4,9,15,2`. You should get back JSON with your code and the right key.
 - On the static Space, view source and count the meta tag: exactly one.
 - The Gradio Space shows Running, not Sleeping.
+
