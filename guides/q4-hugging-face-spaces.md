@@ -76,7 +76,7 @@ Use `--sdk static` and upload `index.html` for the static Space.
 - Return a JSON object that contains both your code and the floored number.
 - Floor the value, do not round it.
 - Both Spaces must be public. A private Space cannot be graded.
-- A sleeping Gradio Space fails the check. Open it in a tab before Check and before Save so it is Running.
+- A sleeping Gradio Space fails the check. Open it in a tab before Check and before Save, and wait for it to finish loading until the page shows Running: a cold Space that is still starting when you press Save fails the check.
 - The word goes in the Space name, not the username.
 - Your code identifies you. Do not put your email or roll number on either page.
 
@@ -86,4 +86,5 @@ Use `--sdk static` and upload `index.html` for the static Space.
 - On the Gradio Space, open "Use via API" and call `calc` with `4,9,15,2`. You should get back JSON with your code and the right key.
 - On the static Space, view source and count the meta tag: exactly one.
 - The Gradio Space shows Running, not Sleeping.
+
 
